@@ -48,6 +48,9 @@ class PC:
         if self.repair_cost / self.cost >= MAX_REPAIR_RATIO:
             print(f"Le PC : {self.name} a coûté {self.repair_cost} € en réparations, soit {self.repair_cost / self.cost:.0%} de son prix d'achat (seuil : {MAX_REPAIR_RATIO:.0%})")
 
+    def check_ram_go(self):
+        if self.ram_go < MIN_RAM_GO:
+            print(f"Le PC : {self.name} n'a que {self.ram_go} Go de RAM (minimum : {MIN_RAM_GO} Go), mémoire insuffisante pour les usages actuels")
 
 #-------------------------------------------------ENFANTS-------------------------------------------------
 class Laptop(PC):
